@@ -9,7 +9,19 @@
     "geom:bbox":"-10.9714,8.64387,-10.9714,8.64387",
     "geom:latitude":8.64387,
     "geom:longitude":-10.9714,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Koidu",
+    "gn:country_code":"SL",
+    "gn:dem":381,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2407656,
+    "gn:latitude":8.64387,
+    "gn:longitude":-10.9714,
+    "gn:modification_date":"2026-05-06",
+    "gn:name":"Koidu",
     "gn:population":128030,
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421469 (Kono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2407656: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2407656"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895057056,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Koidu",
     "wof:parent_id":890421469,
     "wof:placetype":"locality",

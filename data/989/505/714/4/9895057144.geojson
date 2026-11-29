@@ -9,6 +9,19 @@
     "geom:bbox":"-11.70162,7.34113,-11.70162,7.34113",
     "geom:latitude":7.34113,
     "geom:longitude":-11.70162,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2404399",
+    "gn:asciiname":"Nyandehun",
+    "gn:country_code":"SL",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425634,
+    "gn:latitude":7.34113,
+    "gn:longitude":-11.70162,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Nyandehun",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779069 (Pujehun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425634"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057144,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Nyandehun",
     "wof:parent_id":1108779069,
     "wof:placetype":"locality",

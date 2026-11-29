@@ -9,6 +9,19 @@
     "geom:bbox":"-11.1915,7.76513,-11.1915,7.76513",
     "geom:latitude":7.76513,
     "geom:longitude":-11.1915,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2407781",
+    "gn:asciiname":"Jaluahun",
+    "gn:country_code":"SL",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425394,
+    "gn:latitude":7.76513,
+    "gn:longitude":-11.1915,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Jaluahun",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890453879 (Kenema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425394: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425394"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057097,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Jaluahun",
     "wof:parent_id":890453879,
     "wof:placetype":"locality",

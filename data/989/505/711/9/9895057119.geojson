@@ -9,6 +9,19 @@
     "geom:bbox":"-11.99578,8.28814,-11.99578,8.28814",
     "geom:latitude":8.28814,
     "geom:longitude":-11.99578,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2405008",
+    "gn:asciiname":"Njala",
+    "gn:country_code":"SL",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425454,
+    "gn:latitude":8.28814,
+    "gn:longitude":-11.99578,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Njala",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779067 (Moyamba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425454: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425454"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057119,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Njala",
     "wof:parent_id":1108779067,
     "wof:placetype":"locality",

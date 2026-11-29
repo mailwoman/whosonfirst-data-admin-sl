@@ -9,6 +9,19 @@
     "geom:bbox":"-10.86293,9.40845,-10.86293,9.40845",
     "geom:latitude":9.40845,
     "geom:longitude":-10.86293,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2407650",
+    "gn:asciiname":"Fankaia",
+    "gn:country_code":"SL",
+    "gn:dem":563,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426321,
+    "gn:latitude":9.40845,
+    "gn:longitude":-10.86293,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Fankaia",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421473 (Koinadugu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426321"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057274,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Fankaia",
     "wof:parent_id":890421473,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-13.14041,8.76547,-13.14041,8.76547",
     "geom:latitude":8.76547,
     "geom:longitude":-13.14041,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2404431",
+    "gn:asciiname":"Rogbom",
+    "gn:country_code":"SL",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425747,
+    "gn:latitude":8.76547,
+    "gn:longitude":-13.14041,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Rogbom",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779065 (Port Loko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425747"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057209,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Rogbom",
     "wof:parent_id":1108779065,
     "wof:placetype":"locality",

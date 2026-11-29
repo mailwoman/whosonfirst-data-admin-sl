@@ -9,6 +9,19 @@
     "geom:bbox":"-12.06175,8.94137,-12.06175,8.94137",
     "geom:latitude":8.94137,
     "geom:longitude":-12.06175,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2409983",
+    "gn:asciiname":"Pate Bana",
+    "gn:country_code":"SL",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746660,
+    "gn:latitude":8.94137,
+    "gn:longitude":-12.06175,
+    "gn:modification_date":"2024-02-22",
+    "gn:name":"Pate Bana",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428993 (Bombali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746660: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746660"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057057,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Pate Bana",
     "wof:parent_id":890428993,
     "wof:placetype":"locality",

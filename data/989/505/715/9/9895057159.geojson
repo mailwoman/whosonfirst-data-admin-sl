@@ -9,6 +9,19 @@
     "geom:bbox":"-12.34344,8.24976,-12.34344,8.24976",
     "geom:latitude":8.24976,
     "geom:longitude":-12.34344,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2405008",
+    "gn:asciiname":"Falaba",
+    "gn:country_code":"SL",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425664,
+    "gn:latitude":8.24976,
+    "gn:longitude":-12.34344,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Falaba",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779067 (Moyamba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425664: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425664"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057159,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Falaba",
     "wof:parent_id":1108779067,
     "wof:placetype":"locality",

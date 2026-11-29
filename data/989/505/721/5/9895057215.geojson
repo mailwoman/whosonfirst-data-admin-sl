@@ -9,6 +9,19 @@
     "geom:bbox":"-11.01346,8.18581,-11.01346,8.18581",
     "geom:latitude":8.18581,
     "geom:longitude":-11.01346,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2407781",
+    "gn:asciiname":"Sembehun",
+    "gn:country_code":"SL",
+    "gn:dem":273,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425794,
+    "gn:latitude":8.18581,
+    "gn:longitude":-11.01346,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Sembehun",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890453879 (Kenema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425794: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425794"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057215,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Sembehun",
     "wof:parent_id":890453879,
     "wof:placetype":"locality",

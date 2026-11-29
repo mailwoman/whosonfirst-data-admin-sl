@@ -9,6 +9,19 @@
     "geom:bbox":"-12.71412,8.95342,-12.71412,8.95342",
     "geom:latitude":8.95342,
     "geom:longitude":-12.71412,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2404431",
+    "gn:asciiname":"Lungi",
+    "gn:country_code":"SL",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426198,
+    "gn:latitude":8.95342,
+    "gn:longitude":-12.71412,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Lungi",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779065 (Port Loko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426198: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426198"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057247,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Lungi",
     "wof:parent_id":1108779065,
     "wof:placetype":"locality",
