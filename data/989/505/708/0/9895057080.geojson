@@ -9,6 +9,19 @@
     "geom:bbox":"-12.09297,7.8548,-12.09297,7.8548",
     "geom:latitude":7.8548,
     "geom:longitude":-12.09297,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2410021",
+    "gn:asciiname":"Gendema",
+    "gn:country_code":"SL",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425313,
+    "gn:latitude":7.8548,
+    "gn:longitude":-12.09297,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Gendema",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428997 (Bo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425313: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425313"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057080,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Gendema",
     "wof:parent_id":890428997,
     "wof:placetype":"locality",

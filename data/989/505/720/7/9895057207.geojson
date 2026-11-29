@@ -9,6 +9,19 @@
     "geom:bbox":"-13.17323,8.91883,-13.17323,8.91883",
     "geom:latitude":8.91883,
     "geom:longitude":-13.17323,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2408083",
+    "gn:asciiname":"Rogbom",
+    "gn:country_code":"SL",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425741,
+    "gn:latitude":8.91883,
+    "gn:longitude":-13.17323,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Rogbom",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890453881 (Kambia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425741: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425741"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057207,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Rogbom",
     "wof:parent_id":890453881,
     "wof:placetype":"locality",

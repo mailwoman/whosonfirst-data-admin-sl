@@ -9,6 +9,19 @@
     "geom:bbox":"-11.54818,9.30158,-11.54818,9.30158",
     "geom:latitude":9.30158,
     "geom:longitude":-11.54818,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2407650",
+    "gn:asciiname":"Kondembaia",
+    "gn:country_code":"SL",
+    "gn:dem":379,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426420,
+    "gn:latitude":9.30158,
+    "gn:longitude":-11.54818,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kondembaia",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421473 (Koinadugu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426420"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057289,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Kondembaia",
     "wof:parent_id":890421473,
     "wof:placetype":"locality",

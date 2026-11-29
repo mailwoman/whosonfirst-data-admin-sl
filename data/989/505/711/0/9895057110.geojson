@@ -9,6 +9,19 @@
     "geom:bbox":"-12.12694,7.71257,-12.12694,7.71257",
     "geom:latitude":7.71257,
     "geom:longitude":-12.12694,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2405008",
+    "gn:asciiname":"Buyama",
+    "gn:country_code":"SL",
+    "gn:dem":52,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425438,
+    "gn:latitude":7.71257,
+    "gn:longitude":-12.12694,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Buyama",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428997 (Bo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425438: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425438"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057110,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Buyama",
     "wof:parent_id":890428997,
     "wof:placetype":"locality",

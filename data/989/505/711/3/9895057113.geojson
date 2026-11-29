@@ -9,6 +9,19 @@
     "geom:bbox":"-12.13213,7.53798,-12.13213,7.53798",
     "geom:latitude":7.53798,
     "geom:longitude":-12.13213,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2409913",
+    "gn:asciiname":"Nyandehun",
+    "gn:country_code":"SL",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425442,
+    "gn:latitude":7.53798,
+    "gn:longitude":-12.13213,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Nyandehun",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428991 (Bonthe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425442"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057113,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Nyandehun",
     "wof:parent_id":890428991,
     "wof:placetype":"locality",

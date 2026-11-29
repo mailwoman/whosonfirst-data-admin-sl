@@ -9,6 +9,19 @@
     "geom:bbox":"-11.98264,7.96397,-11.98264,7.96397",
     "geom:latitude":7.96397,
     "geom:longitude":-11.98264,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2410021",
+    "gn:asciiname":"Kowama",
+    "gn:country_code":"SL",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425322,
+    "gn:latitude":7.96397,
+    "gn:longitude":-11.98264,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kowama",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428997 (Bo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425322: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425322"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057083,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Kowama",
     "wof:parent_id":890428997,
     "wof:placetype":"locality",

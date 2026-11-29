@@ -9,6 +9,19 @@
     "geom:bbox":"-10.91544,7.86775,-10.91544,7.86775",
     "geom:latitude":7.86775,
     "geom:longitude":-10.91544,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2408249",
+    "gn:asciiname":"Kpubu",
+    "gn:country_code":"SL",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425411,
+    "gn:latitude":7.86775,
+    "gn:longitude":-10.91544,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kpubu",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421475 (Kailahun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425411"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057102,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Kpubu",
     "wof:parent_id":890421475,
     "wof:placetype":"locality",

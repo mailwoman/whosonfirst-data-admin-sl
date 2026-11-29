@@ -9,6 +9,19 @@
     "geom:bbox":"-11.22614,8.53738,-11.22614,8.53738",
     "geom:latitude":8.53738,
     "geom:longitude":-11.22614,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2407469",
+    "gn:asciiname":"Baoma",
+    "gn:country_code":"SL",
+    "gn:dem":315,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426479,
+    "gn:latitude":8.53738,
+    "gn:longitude":-11.22614,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Baoma",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421469 (Kono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426479: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426479"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057305,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Baoma",
     "wof:parent_id":890421469,
     "wof:placetype":"locality",

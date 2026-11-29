@@ -9,6 +9,19 @@
     "geom:bbox":"-12.78365,9.04054,-12.78365,9.04054",
     "geom:latitude":9.04054,
     "geom:longitude":-12.78365,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2408083",
+    "gn:asciiname":"Gbonko",
+    "gn:country_code":"SL",
+    "gn:dem":42,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425683,
+    "gn:latitude":9.04054,
+    "gn:longitude":-12.78365,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Gbonko",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779065 (Port Loko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425683"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057175,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Gbonko",
     "wof:parent_id":1108779065,
     "wof:placetype":"locality",

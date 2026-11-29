@@ -9,6 +9,19 @@
     "geom:bbox":"-12.63548,9.11777,-12.63548,9.11777",
     "geom:latitude":9.11777,
     "geom:longitude":-12.63548,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2404431",
+    "gn:asciiname":"Rochin",
+    "gn:country_code":"SL",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425690,
+    "gn:latitude":9.11777,
+    "gn:longitude":-12.63548,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Rochin",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779065 (Port Loko), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425690"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057181,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Rochin",
     "wof:parent_id":1108779065,
     "wof:placetype":"locality",

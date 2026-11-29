@@ -9,6 +9,19 @@
     "geom:bbox":"-11.92275,9.07843,-11.92275,9.07843",
     "geom:latitude":9.07843,
     "geom:longitude":-11.92275,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2409983",
+    "gn:asciiname":"Mawure",
+    "gn:country_code":"SL",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426425,
+    "gn:latitude":9.07843,
+    "gn:longitude":-11.92275,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Mawure",
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428993 (Bombali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426425"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057292,
-    "wof:lastmodified":1795735055,
+    "wof:lastmodified":1795933132,
     "wof:name":"Mawure",
     "wof:parent_id":890428993,
     "wof:placetype":"locality",
