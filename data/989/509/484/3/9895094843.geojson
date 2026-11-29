@@ -9,7 +9,19 @@
     "geom:bbox":"-12.70098,9.12379,-12.70098,9.12379",
     "geom:latitude":9.12379,
     "geom:longitude":-12.70098,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"North West Province",
+    "gn:country_code":"SL",
+    "gn:dem":41,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":11919533,
+    "gn:latitude":9.12379,
+    "gn:longitude":-12.70098,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"North West Province",
     "gn:population":1162065,
+    "gn:timezone":"Africa/Freetown",
     "iso:country":"SL",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 11919533 (North West Province): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/11919533"
+        },
+        {
+            "citation":"GeoNames row 11919533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/11919533"
         }
     ],
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094843,
-    "wof:lastmodified":1795801364,
+    "wof:lastmodified":1795933132,
     "wof:name":"North West",
     "wof:parent_id":85632467,
     "wof:placetype":"region",
