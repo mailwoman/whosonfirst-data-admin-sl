@@ -18,6 +18,13 @@
     "lbl:longitude":-13.232287,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2409306: \"Freetown\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2409306"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_approximate":1,
     "mz:is_current":1,
@@ -613,7 +620,7 @@
         85632467
     ],
     "wof:concordances":{
-        "gn:id":2408770,
+        "gn:id":2409306,
         "gp:id":1419467,
         "ne:id":1159150625,
         "qs_pg:id":1083581,
@@ -650,7 +657,7 @@
         }
     ],
     "wof:id":421176817,
-    "wof:lastmodified":1706240664,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Freetown",
     "wof:parent_id":1108779071,
